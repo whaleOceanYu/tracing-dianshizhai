@@ -24,12 +24,25 @@
       "text_status": "ai_corrected",
       "text_correction_note": "已對照原圖逐句核過；「試創尚也」「暑為更政」兩處為推測，把握不足100%",
       "description_modern": "一艘大型載人氣球懸浮於海面上空，以繩索繫著一艘正在下沉、艙室進水的西式輪船，遠處另有帆船與冒煙船隻。畫面呈現西方人利用氣球（氣囊）技術打撈沉船、吊起水底重物的新式發明。",
-      "tags_object": ["氣球", "輪船", "帆船", "銅板", "碳氣裝置"],
-      "tags_theme": ["西方科技", "新知新法", "海難打撈"],
+      "tags_object": [
+        "氣球",
+        "輪船",
+        "帆船",
+        "銅板",
+        "碳氣裝置"
+      ],
+      "tags_theme": [
+        "西方科技",
+        "新知新法",
+        "海難打撈"
+      ],
       "persons": [],
       "places": [],
       "shenbao_links": [],
-      "literature_links": []
+      "literature_links": [],
+      "date_estimated": "1895-04-01",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "飛行想像"
     },
     {
       "id": "bsb00075644_0049",
@@ -53,12 +66,27 @@
       "text_status": "ai_corrected",
       "text_correction_note": "「先載往費城」的地名為推測（原字不清），需人工核對；其餘句讀已對照原圖",
       "description_modern": "一頭體型碩大、皮膚泛白灰色的暹羅白象站立於欄舍中，正文描述其自暹羅購得、以輪船運送途中籠破逸出、後輾轉運至美國費城與紐約公開展覽供人參觀的經過。左頁另繪美國使節在漢口受中國官員列隊迎接的場景。",
-      "tags_object": ["白象", "輪船", "欄舍"],
-      "tags_theme": ["異域珍奇", "中西交流", "動物奇聞"],
+      "tags_object": [
+        "白象",
+        "輪船",
+        "欄舍"
+      ],
+      "tags_theme": [
+        "異域珍奇",
+        "中西交流",
+        "動物奇聞"
+      ],
       "persons": [],
-      "places": ["暹羅", "費城", "紐約"],
+      "places": [
+        "暹羅",
+        "費城",
+        "紐約"
+      ],
       "shenbao_links": [],
-      "literature_links": []
+      "literature_links": [],
+      "date_estimated": "1884-06-27",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "西洋奇聞"
     },
     {
       "id": "bsb00075647_0220",
@@ -73,21 +101,52 @@
       "date_precision": "estimated",
       "title": "鴨綠江戰勝圖",
       "title_ocr": "鴨綠江戰勝圖",
-      "artist": "塘香",
+      "artist": "金蟾香",
       "artist_confidence": "low",
       "artist_ocr": "塘香",
       "text_raw": "倭奴戕除十變聯戰局已戚皇上特命吳清帥中丞周玉山廉訪馳教赴軍潜卒陸師前往剿又恐中途梗倭奴所來國令北洋海軍兵船十二艘鎮遠定遠靖遠來遠致遠經遠平遠揚威超勇廣甲盍水雷船六艘由旅順護送至大同江登陸事畢撤出大同江將近鴨綠江遇一名大東溝者忽見倭奴大鐵甲艦十二艘衝風逐浪而來時海軍正提督丁禹廷尚書其副提督徒員迺的旅展主定通船工急社旗令各船準備迎敵及後一船近定遠當先開炮擊傷倭奴最大最堅之船一艘時十八日正午也倭國兵船除濟遠平遠遠威道三艘逃水雷艇六艘另駐江口護衛運兵船之外實剩八艘而軍炮火交加各注意提座船我國致遠船鄧管駕妆品見各船未能取勝即足機器掉流儀穫一艘致為倭軍所圍其林君永井所帶之經遠船同時沉下倭奴兵勢し我軍更奮系盲信直至傍晚五點鐘共擊沉倭船四艘傷三艘餘皆敗北而逃倭好死と枕著傷者更不計其數誰不是伊天計而快人心也",
       "text_corrected": null,
       "text_verified": null,
       "text_status": "machine",
-      "text_correction_note": "多欄密集敘事+大量艦名專有名詞，今晚未逐字核校，原樣保留hOCR，僅供參考，需之後精校",
+      "text_correction_note": "多欄密集敘事，涉及大量艦船專有名詞，機器識別誤讀率較高，人名/艦名處尤須對照原圖。",
       "description_modern": "描繪1894年黃海海戰（甲午戰爭中鴨綠江外海一帶）場面：中國北洋艦隊十餘艘鐵甲軍艦（定遠、鎮遠、致遠、經遠等）與日本艦隊在巨浪中激戰，一艘敵艦中彈傾覆、桅杆折斷崩塌，士兵落海，硝煙瀰漫。",
-      "tags_object": ["鐵甲艦", "軍艦", "大炮", "水雷船", "海浪"],
-      "tags_theme": ["甲午海戰", "近代海軍科技", "中日戰爭", "歷史事件"],
+      "tags_object": [
+        "鐵甲艦",
+        "軍艦",
+        "大炮",
+        "水雷船",
+        "海浪"
+      ],
+      "tags_theme": [
+        "甲午海戰",
+        "近代海軍科技",
+        "中日戰爭",
+        "歷史事件"
+      ],
       "persons": [],
-      "places": ["鴨綠江", "大東溝", "旅順"],
-      "shenbao_links": [],
-      "literature_links": []
+      "places": [
+        "鴨綠江",
+        "大東溝",
+        "旅順"
+      ],
+      "shenbao_links": [
+        {
+          "date": "1894-09-22",
+          "issue": "shenbao-1894.09-260（申報流水編號 07695）",
+          "ia_identifier": "shenbao-1894.09-260",
+          "ia_url": "https://archive.org/details/shenbao-1894.09-260",
+          "leaf_url": "https://iiif.archive.org/iiif/shenbao-1894.09-260$1/full/full/0/default.jpg",
+          "text_transcribed": "十四生的九寸半口徑克虜卜後膛砲，船皆倭艦中最堅利者，今已悉行毀壞。",
+          "plate_id": "bsb00075647_0220",
+          "lag_days": 5,
+          "date_basis": "配對用的不是本畫幅的推算刊出日，而是畫幅正文自載的事件日期「十八日正午」，經對照史籍，光緒二十年八月十八日即公曆1894年9月17日（黃海海戰/大東溝海戰爆發日），此為外部可核實的換算，非本項目自行推算。",
+          "relation_note": "此段申報文字（見原件leaf 1右上角）描述倭艦所配14生的（14公分）口徑克虜卜後膛砲「今已悉行毀壞」，與本畫幅描繪的黃海海戰倭艦重創情節相互印證，相隔5日見報，符合當時電報傳訊加排版所需時程。僅轉錄此一小段，非全文；原件其餘內容未經逐字核校。"
+        }
+      ],
+      "literature_links": [],
+      "date_estimated": "1894-12-02",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "戰爭風雲"
     },
     {
       "id": "bsb00075647_0234",
@@ -109,14 +168,28 @@
       "text_corrected": null,
       "text_verified": null,
       "text_status": "machine",
-      "text_correction_note": "今晚未逐字核校，原樣保留hOCR",
+      "text_correction_note": null,
       "description_modern": "一艘貨船在江面觸及水雷，發生猛烈爆炸，船體碎片與艙木飛散半空，數名船員落水掙扎，另一艘輪船靠近施救。描述當地水域因戰事佈設水雷未清除乾淨，商船不慎觸雷釀禍的意外事件。",
-      "tags_object": ["水雷", "貨船", "爆炸", "輪船"],
-      "tags_theme": ["海難意外", "戰爭遺患", "近代武器"],
+      "tags_object": [
+        "水雷",
+        "貨船",
+        "爆炸",
+        "輪船"
+      ],
+      "tags_theme": [
+        "海難意外",
+        "戰爭遺患",
+        "近代武器"
+      ],
       "persons": [],
-      "places": ["崇明"],
+      "places": [
+        "崇明"
+      ],
       "shenbao_links": [],
-      "literature_links": []
+      "literature_links": [],
+      "date_estimated": "1894-12-12",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "船堅炮利"
     },
     {
       "id": "bsb00075647_0308",
@@ -138,14 +211,26 @@
       "text_corrected": null,
       "text_verified": null,
       "text_status": "machine",
-      "text_correction_note": "今晚未逐字核校，原樣保留hOCR",
+      "text_correction_note": null,
       "description_modern": "西式醫院內，數位西醫為一名華人女子施行腫瘤切除手術：病人臥於手術椅上，醫生持刀操作，家屬在旁陪同；右頁另繪醫生持巨大已切除的腫瘤展示於陽台，圍觀者驚嘆。描述西醫以外科手術切除一顆重逾百磅巨瘤的醫案。",
-      "tags_object": ["手術刀", "病榻", "巨瘤", "醫院"],
-      "tags_theme": ["西醫外科", "醫學新知", "中西醫比較"],
+      "tags_object": [
+        "手術刀",
+        "病榻",
+        "巨瘤",
+        "醫院"
+      ],
+      "tags_theme": [
+        "西醫外科",
+        "醫學新知",
+        "中西醫比較"
+      ],
       "persons": [],
       "places": [],
       "shenbao_links": [],
-      "literature_links": []
+      "literature_links": [],
+      "date_estimated": "1895-03-12",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "仁醫濟世"
     },
     {
       "id": "bsb00075647_0415",
@@ -167,14 +252,492 @@
       "text_corrected": null,
       "text_verified": null,
       "text_status": "machine",
-      "text_correction_note": "今晚未逐字核校，原樣保留hOCR",
+      "text_correction_note": null,
       "description_modern": "埃及古墓考古現場，西方學者在墓園中發掘、查驗多具保存完好的古代木乃伊（法老與后妃遺體），描繪西人以防腐香料保存屍身不朽之法，並將出土文物運往埃及博物院收藏展示。",
-      "tags_object": ["木乃伊", "石棺", "古墓", "方尖碑"],
-      "tags_theme": ["考古新知", "埃及文明", "西方科學方法"],
+      "tags_object": [
+        "木乃伊",
+        "石棺",
+        "古墓",
+        "方尖碑"
+      ],
+      "tags_theme": [
+        "考古新知",
+        "埃及文明",
+        "西方科學方法"
+      ],
       "persons": [],
-      "places": ["埃及"],
+      "places": [
+        "埃及"
+      ],
       "shenbao_links": [],
-      "literature_links": []
+      "literature_links": [],
+      "date_estimated": "1895-07-20",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "西洋奇聞"
+    },
+    {
+      "id": "bsb00075644_0272",
+      "bsb_object": "bsb00075644",
+      "bsb_page": 272,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075644_00272",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075644/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075644/272",
+      "ji": "丙",
+      "qi": "八",
+      "leaf_no": "五十八",
+      "date_precision": "estimated",
+      "title": "良馬抽角",
+      "title_ocr": "良馬抽角",
+      "artist": "吳友如",
+      "artist_confidence": "high",
+      "artist_ocr": "友如",
+      "text_raw": "滬上日報登有丹参圈王馬麗中有駿馬一匹您養左右耳根挺生兩角提四達利加難距司馬者聞王王命博物醫生動系而莫名其詞一月富者落而新者生探月運易工版時日該意謂世戀與成績如此馬徵得備博物院能仍應以大展之蓋為此馬惜也而皇為九島浩子",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": "同頁另有一段刊有明確紀年「光緒十一年乙酉正月」的跋文，屬另一段編者按語，不確定與本圖是否同期刊出，未併入本記錄，供之後查證日期鏈時參考",
+      "description_modern": "一匹頭部長出兩隻角的駿馬立於馬廄前，數名西人（含獸醫／博物館專家）到場察看鑑定，議定將此馬送交博物院展覽保存供人參觀。",
+      "tags_object": [
+        "馬",
+        "博物院",
+        "馬廄"
+      ],
+      "tags_theme": [
+        "動物奇聞",
+        "西方博物館文化",
+        "新知傳播"
+      ],
+      "persons": [],
+      "places": [],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1885-03-14",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "西洋奇聞"
+    },
+    {
+      "id": "bsb00075645_0816",
+      "bsb_object": "bsb00075645",
+      "bsb_page": 816,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075645_00816",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075645/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075645/816",
+      "ji": "亥",
+      "qi": "十",
+      "leaf_no": "七十四",
+      "date_precision": "estimated",
+      "title": "沈冤待雪",
+      "title_ocr": "沈冤待雪",
+      "artist": "金蟾香",
+      "artist_confidence": "medium",
+      "artist_ocr": "金桂",
+      "text_raw": "前晓有南滙人沉的龍上法界新河橋相近慮不知如何政面捕光嚴時有見證人王金主與阿寶目親情網流国傷頭令打仁濟醫院上海縣校色尊會同英法詠員及法領事法清真法醫生洗完碌具義其远而西醫則謂太陽穴不是致命款扣肉傷須藍西創破质酪絕色尊謂死者係華高点羊料理與論再三會富數次這木定徽日後如何想東公執法者中自有雄衡不敌",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "中西官員與醫生在洋樓前會審一宗命案：華洋雙方就死者傷勢是否致命意見不一，西醫與中方仵作各執一詞，中國知縣、西人領事及法醫生一同到場勘驗商議。呈現中西合作辦理刑案、以西醫法醫鑑定作為證據的司法場景。",
+      "tags_object": [
+        "洋樓",
+        "法醫",
+        "會審"
+      ],
+      "tags_theme": [
+        "中西合璧司法",
+        "法醫鑑定",
+        "近代法律制度"
+      ],
+      "persons": [],
+      "places": [
+        "上海",
+        "法租界"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1891-07-01",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "折獄斷案"
+    },
+    {
+      "id": "bsb00075647_0142",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 142,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00142",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/142",
+      "ji": "樂",
+      "qi": "五",
+      "leaf_no": "四十",
+      "date_precision": "estimated",
+      "title": "電燈灼身",
+      "title_ocr": "電燈灼身",
+      "artist": "何元俊",
+      "artist_confidence": "medium",
+      "artist_ocr": "明甫",
+      "text_raw": "浦東北電無公司電燈公司道為之助廠嘻氣違首古道日派雞骨肉之說且有记国泰越者一王一会力之人可而刀款情尚義為友捐軀一至我叫不加人一等者光忽藉此燈專係同李某甲信王尋中不見思歷時太久名制管燈者實因念同袍之谊通上二向主電燈公司应每夕至百老匯路沿京電燈素精勤前晚一點一刻時道",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "夜間街道上一具電燈路燈燈罩冒出濃煙，一名維修電燈的工人被燒傷、慌張逃避，路人驚呼圍觀；左頁另繪夜晚點燈人巡視橋上路燈的場景。描述電燈公司員工在維修電力路燈時意外灼傷的事故。",
+      "tags_object": [
+        "電燈",
+        "路燈",
+        "電線杆"
+      ],
+      "tags_theme": [
+        "電力新知",
+        "近代市政設施",
+        "工業意外"
+      ],
+      "persons": [],
+      "places": [
+        "上海"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1894-08-24",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "聲光電化"
+    },
+    {
+      "id": "bsb00075647_0284",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 284,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00284",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/284",
+      "ji": "射",
+      "qi": "十一",
+      "leaf_no": "八十二",
+      "date_precision": "estimated",
+      "title": "自拔羅網",
+      "title_ocr": "自拔羅網",
+      "artist": "金蟾香",
+      "artist_confidence": "medium",
+      "artist_ocr": "金塘香",
+      "text_raw": "倭人犯順侶及金州日前潣走埋伏地雷多個瞬倭人逃遁北埋伏者有女祝寡孩以電引遂北者若城内堵或伏地雷多個瞞城外者暗祝寡好置石塊或女祝寡等引雹両往稽謂軍食黄地雷見窖両往惟倭簡祐前發哦達軍卒見窖两往惟倭",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": "圖中人物疑為倭軍誤觸自設地雷，情節有待人工複核。",
+      "description_modern": "山林間一具地雷（以電力引爆）猛然炸開，硝煙沖天、碎石與斷木四散，數名倭兵被爆炸波及倒地，另有士兵倉皇奔逃。描繪以電力引爆地雷的近代軍事技術用於戰事的場面。",
+      "tags_object": [
+        "地雷",
+        "爆炸",
+        "電線"
+      ],
+      "tags_theme": [
+        "近代軍事科技",
+        "甲午戰爭",
+        "電力引爆"
+      ],
+      "persons": [],
+      "places": [
+        "金州"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1895-02-20",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "戰爭風雲"
+    },
+    {
+      "id": "bsb00075647_0314",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 314,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00314",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/314",
+      "ji": "御",
+      "qi": "二",
+      "leaf_no": "十二",
+      "date_precision": "estimated",
+      "title": "蛇腹吞羊",
+      "title_ocr": "蛇腹吞羊",
+      "artist": "張志瀛",
+      "artist_confidence": "high",
+      "artist_ocr": "張志瀛",
+      "text_raw": "南洋麻六甲之武吃魔迷地方有亚表由人沙远者教上月廿六早互園股洋轉瞬间羣羊争光奔竄給點已失一頭和基異之後見臨坑草裹盤踞一蛇嬌羞道龍沙速發呼截擊登時倒斃計園有學人温日新書持刀而至割闷蛇腹則羊在与站加前好关军却被其所吞噬由長取其膀而剝其皮聚新焚之皮化成灰入菓料再加淘洗的得精金一錢四个之重據云叫蛇膚革含有金質設以化學之法取之也然記者雖眾顏疑其為李詠之談未必果精於化學惜南洋未有格致書院否則持其說相質、話當必",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "南洋牧場上一群羊隻受驚奔散，一條巨蛇盤踞草叢，吞下一隻羊後被牧人合力擊斃剖腹取羊；文中記述有人以化學方法分析蛇皮，聲稱燒灰淘洗後得金屬成分，記者對此說存疑，並提及當地缺乏格致（科學）書院可供查證。",
+      "tags_object": [
+        "蛇",
+        "羊",
+        "化學實驗"
+      ],
+      "tags_theme": [
+        "博物奇聞",
+        "化學新知",
+        "科學存疑精神"
+      ],
+      "persons": [],
+      "places": [
+        "麻六甲",
+        "南洋"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1895-03-22",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "聲光電化"
+    },
+    {
+      "id": "bsb00075647_0363",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 363,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00363",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/363",
+      "ji": "御",
+      "qi": "八",
+      "leaf_no": "六十一",
+      "date_precision": "estimated",
+      "title": "闢山得舟",
+      "title_ocr": "闢山得舟",
+      "artist": "符節",
+      "artist_confidence": "low",
+      "artist_ocr": "符節",
+      "text_raw": "舟以行水不圖挂山间浔之外浮来信文琅威國境肉高克斯地方有土山一座廣不過十五大七座千百年矣祖傳富日有王者居焉丹國真一異事也闭山得舟",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "西方學者與工人在山坡上開挖，掘出一艘深埋地下、保存完整的古代木船，眾人合力搬運考察，準備運往博物院收藏展覽。描述丹麥境內山中意外掘得古船的考古發現。",
+      "tags_object": [
+        "古船",
+        "博物院",
+        "考古工具"
+      ],
+      "tags_theme": [
+        "考古新知",
+        "西方科學方法",
+        "北歐歷史"
+      ],
+      "persons": [],
+      "places": [
+        "丹麥"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1895-05-21",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "西洋奇聞"
+    },
+    {
+      "id": "bsb00075647_0469",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 469,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00469",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/469",
+      "ji": "書",
+      "qi": "九",
+      "leaf_no": "六十七",
+      "date_precision": "estimated",
+      "title": "倭兵大創",
+      "title_ocr": "倭兵大創",
+      "artist": "金蟾香",
+      "artist_confidence": "medium",
+      "artist_ocr": "金桂",
+      "text_raw": "劉大将軍自兴倭兵接使迄漲齊戦露布徐馳宜而倭人所深膽敉戰倭大將軍知其必养報復也光片安平口内外安設水雷魚雷及浸透润油三叔拍稻草操得成洞上壓巨石又将寫毛隔成大前祖糖浸透火油置花扇工一二埋藏海底安排风畢忽探報倭兵艦子被し駛入安平口外六十里下疏於是水兵水鬼先将粗藤順流放下且以毛竹围之不合飄散借去巨石而所壓叔拍紫草飄浮水面很時水鬼将亂逼很淺息削號兌一款水雷魚雷齊發洋上太營花環施致烤水面之竹木扫糠引火逆着烈統飛騰恍如曹阿瞞慶六素壁時計燒燉木賀兵那二十四隻鐵甲船示書成廢物燒死後兵二萬餘人全軍畫蕩",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "港灣內密集停泊的日本艦隊遭中國軍隊預先佈設的水雷、魚雷齊發引爆，多艘鐵甲軍艦中彈起火、桅杆折斷、船身傾覆，海面硝煙瀰漫、殘骸與士兵散落水中。描繪中國軍隊以水雷戰術重創日本艦隊的場面。",
+      "tags_object": [
+        "鐵甲船",
+        "水雷",
+        "魚雷",
+        "軍艦"
+      ],
+      "tags_theme": [
+        "近代海軍科技",
+        "甲午戰爭",
+        "水雷戰術"
+      ],
+      "persons": [],
+      "places": [
+        "安平口"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1895-09-28",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "戰爭風雲"
+    },
+    {
+      "id": "bsb00075647_0483",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 483,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00483",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/483",
+      "ji": "書",
+      "qi": "十一",
+      "leaf_no": "八十一",
+      "date_precision": "estimated",
+      "title": "闔子遇救",
+      "title_ocr": "闔子遇救",
+      "artist": "張志瀛",
+      "artist_confidence": "high",
+      "artist_ocr": "張志溔",
+      "text_raw": "蘇州葑门外人黄某闹設水菓行業娶安某氏年有二十貌亦可人生一子も週歲吴迩来据息患痴如醉如痴不省人事一日杞子北愫阅啼款派將使湖馬老去誠史新用手撫摩西子师风故婦招觸發瘋疾隨取并州快剪刀将赤子堂頭落雖未除派區施種武と鮮血淋漓痛海龍嘶為夫所見大童無措幸鄰人為延天賜性西醫起即施救數刀畫清信慢今就示险关",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "一名西醫在家中為受傷幼兒緊急施救，母親與家人在旁焦急圍看；描述母親因精神疾病發作誤傷幼子，鄰人延請西醫及時止血救治、化解危機的事件。",
+      "tags_object": [
+        "西醫",
+        "急救",
+        "嬰兒"
+      ],
+      "tags_theme": [
+        "西醫急救",
+        "醫學新知",
+        "家庭意外"
+      ],
+      "persons": [],
+      "places": [
+        "蘇州"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1895-10-18",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "仁醫濟世"
+    },
+    {
+      "id": "bsb00075647_0505",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 505,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00505",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/505",
+      "ji": "數",
+      "qi": "一",
+      "leaf_no": "三",
+      "date_precision": "estimated",
+      "title": "輿尸以歸",
+      "title_ocr": "輿尸以歸",
+      "artist": "良心",
+      "artist_confidence": "low",
+      "artist_ocr": "良心",
+      "text_raw": "日人虜臺兵所拷充傷之數不堪較之前報稍已多廣島醫院兵士受創情形及大半失事由臺載回僑兵又遭轟裂之苦民不見谓兵瘟疫甚眾也近見拨士多骨折劓劃連敗顴血飛肉海兵傷者殘廢平莊將帶平淮兵往臺士殘平自前相以平洋屍痗運至海濱用船戴回本國以",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "海灘上士兵合力將傷兵、遺體以擔架搬運，安置上一列蒸汽火車與一艘輪船，準備運送回國；描繪甲午戰爭中日本傷亡士兵利用火車與輪船兩種近代交通工具運返後方的場面。",
+      "tags_object": [
+        "火車",
+        "輪船",
+        "擔架"
+      ],
+      "tags_theme": [
+        "近代交通科技",
+        "甲午戰爭",
+        "戰地醫療"
+      ],
+      "persons": [],
+      "places": [
+        "臺灣"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1895-11-07",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "戰爭風雲"
+    },
+    {
+      "id": "bsb00075647_0568",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 568,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00568",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/568",
+      "ji": "數",
+      "qi": "九",
+      "leaf_no": "六十六",
+      "date_precision": "estimated",
+      "title": "拱北飛災",
+      "title_ocr": "拱北飛災",
+      "artist": "張志瀛",
+      "artist_confidence": "high",
+      "artist_ocr": "張志溔",
+      "text_raw": "招商挂北輪船兵每八月間至錦州運兵每次約裝兵一千名五百君以尚有二百餘名不知如何忽遭炸裂船首藏有火藥不知如何忽然炸裂政将金船震動人物俱傷船主見事勢已急令時救命艇放下以便救人倉皇中惟泊菓弹炸裂報忽一间反炮更仔飛教釜め石破天驚船主知事不可名指揮各人遊入小艇而衆兵争先恐後致懸艇之绳中斷人皆墜入海中",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": null,
+      "description_modern": "招商局輪船「拱北」號在海上因船艙火藥意外炸裂，濃煙自多具煙囪竄起，船身劇烈震動，船員與士兵紛紛跳入救生艇或墜海逃生。描繪一艘運兵輪船因火藥意外爆炸引發的重大海難。",
+      "tags_object": [
+        "輪船",
+        "爆炸",
+        "救生艇"
+      ],
+      "tags_theme": [
+        "近代航運事故",
+        "招商局",
+        "海難"
+      ],
+      "persons": [],
+      "places": [
+        "錦州"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1896-01-26",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "舟車便利"
+    },
+    {
+      "id": "bsb00075647_0112",
+      "bsb_object": "bsb00075647",
+      "bsb_page": 112,
+      "iiif_image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075647_00112",
+      "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00075647/manifest",
+      "ocr_url": "https://api.digitale-sammlungen.de/ocr/bsb00075647/112",
+      "ji": "樂",
+      "qi": "二",
+      "leaf_no": "十",
+      "date_precision": "estimated",
+      "title": "萬年鐘",
+      "title_ocr": "萬年鐘",
+      "artist": "金蟾香",
+      "artist_confidence": "low",
+      "artist_ocr": "塘香",
+      "text_raw": "美國紐約率有大自鳴鐘一具相傳名人瑪爾定所作其鐘高廣真深皆一丈六尺重一千一百斤輪盤二百六十五放關蓄相合以一擺運動攝育十二锤牽掣藉以激盪一鐘每八日回後一次其第十二錘二千年福需一佼製法渾厚質甚堅固可用至一萬年不必停改過此則須更易其製六發上報沙數小數點數日數七日數月數數及闰月數的極周密市圈像一百二十八幀每幀高一尺五寸係耶稣及十二宗徒共各名人佛每下鐘一宗徒出儀即退下扶至十二路鐘則耶穌像出伸手作祝福狀各名人像則遇所氣而出每日四次鍾中秦八音盒宮商迷和播间百步外链顶钢鶏一每阅六下鐘寫作喔聲越生者無異西人之爭奇鬥巧装令人不可思議",
+      "text_corrected": null,
+      "text_verified": null,
+      "text_status": "machine",
+      "text_correction_note": "此篇經與陳平原、夏曉虹《圖像晚清》書目交叉核對後定位。",
+      "description_modern": "紐約一座巨型自鳴鐘塔，頂端立有金雞報時裝置，鐘身裝飾耶穌與十二宗徒雕像，每逢報時各尊雕像依次伸手示意；西方遊客一家老小在欄杆外圍觀讚嘆。描繪美國精工製造、可運轉萬年不停的機械鐘樓奇觀。",
+      "tags_object": [
+        "自鳴鐘",
+        "鐘塔",
+        "雕像"
+      ],
+      "tags_theme": [
+        "機械新知",
+        "西方工藝",
+        "報時裝置"
+      ],
+      "persons": [],
+      "places": [
+        "紐約"
+      ],
+      "shenbao_links": [],
+      "literature_links": [],
+      "date_estimated": "1894-07-25",
+      "date_estimation_note": "按集序×每集12期×10日/期線性推算，集序依陳平原、夏曉虹《圖像晚清》（天干→地支→八音→六藝→文行忠信→元亨利貞）。此排序與本項目說明書2.3節原假設順序不同，以出版學術著作為準，但集序本身仍待對照原書索引最終確認。旬刊實際出版存在不規則，此值僅供參考，不作為考證依據。",
+      "category": "聲光電化"
     }
-  ]
+  ],
+  "_category_note": "category 採用陳平原《點石齋畫報選》（貴陽：貴州教育出版社，2000）的15類分卷方式（戰爭風雲/中外交涉/船堅炮利/聲光電化/舟車便利/飛行想像/仁醫濟世/新舊學堂/折獄斷案/租界印象/華洋雜處/文化娛樂/西洋奇聞/東瀛風情/海外遊歷），作為本項目主題分類的統一標準。"
 }
