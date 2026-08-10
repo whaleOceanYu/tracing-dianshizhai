@@ -33,19 +33,20 @@ function freeTextScore(query, plate) {
     if (ch === " ") continue;
     if (hay.includes(ch)) hits += 1;
   }
-  let bonus = 0;
-  if (hay.includes(q)) bonus = 2;
-  return hits / Math.max(qChars.length, 1) + bonus;
+  const overlap = hits / Math.max(qChars.length, 1);
+  // 整串命中給予加權，但總分與餘弦相似度同樣鎖在 0–1 區間，避免兩種計分路徑的數值不可比。
+  const score = hay.includes(q) ? 0.6 + 0.4 * overlap : 0.6 * overlap;
+  return Math.min(1, score);
 }
 
 const MODE_INFO = {
   semantic: {
     label: "語義檢索",
-    hint: "用現代漢語概念找圖，比對的是模型讀圖後寫下的畫面描述，不要求你知道原文措辭。可以直接輸入文字，也可以點下方的示範查詢。",
+    hint: "本功能以現代漢語概念檢索畫幅，系統比對之對象為模型生成的畫面描述，無須知悉原文所用歷史詞彙。可直接輸入查詢詞，或選用下方示範查詢。",
   },
   keyword: {
     label: "關鍵詞檢索",
-    hint: "比對篇名與畫面描述、標籤裡的文字，輸入的字詞必須真的出現在這些欄位裡才會命中。",
+    hint: "本功能比對篇名、畫面描述與標籤中的文字，僅當輸入字詞確實存在於上述欄位時方能命中。",
   },
 };
 
@@ -128,7 +129,10 @@ export default function Home() {
       </Head>
 
       <div className="masthead">
-        <div className="project-name">点石尋踪 Tracing Dianshizhai</div>
+        <h1 className="project-name">
+          点石尋踪
+          <span className="project-name-en">Tracing Dianshizhai</span>
+        </h1>
         <img src="/images/title-wordmark.png" alt="點石齋畫報" className="wordmark-img" />
         <div className="masthead-sub">BSB 藏本 IIIF 全文影像</div>
         <div className="corpus-stat">
@@ -225,7 +229,10 @@ export default function Home() {
               ))}
             </div>
           </div>
-          <p className="facet-note">主題分類依陳平原《點石齋畫報選》分類方式。</p>
+          <p className="facet-note">
+            主題分類採陳平原《點石齋畫報選》十五類體系，現有語料覆蓋其中八類；
+            畫師依已知畫師名錄比對，僅列出現有語料中出現者。
+          </p>
         </div>
       </div>
 
@@ -261,7 +268,8 @@ export default function Home() {
 
       <footer className="site">
         圖像由巴伐利亞州立圖書館（BSB）IIIF 即時調取，不托管、不轉存。
-        文本校正狀態與估算日期依據見各畫幅詳情頁標記。項目仍在打磨中，語料規模將持續擴大。
+        文本校正狀態與估算日期依據見各畫幅詳情頁標記。
+        本站現收錄之語料為階段性成果，後續將依既定進度擴充規模。
       </footer>
     </div>
   );

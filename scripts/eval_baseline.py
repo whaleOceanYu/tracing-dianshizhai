@@ -20,10 +20,36 @@ OUT_PATH = ROOT / "data" / "samples" / "baseline_metrics.json"
 
 JI_CHARS = set("甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥元亨利貞金石絲竹匏土革木禮樂射御書數文行忠信")
 
-ARTIST_WHITELIST = [
-    "吳友如", "金蟾香", "張志瀛", "田子琳", "周慕橋",
-    "何元俊", "符艮心", "顧月洲", "馬子明",
-]
+# 代表名 -> 該畫師的其他署款形式（名、字、號、異體寫法）。
+# 同一人以代表名歸一，避免名錄重複計算（見 docs/點石齋畫報畫師表.md 第三節）。
+# 何元俊／何明甫、王釗／王劍 兩組著錄尚有爭議，此處從多數名錄視為同一人。
+ARTIST_ALIASES = {
+    # 吳友如另有別署單字「猷」，但單字比對在 hOCR 噪聲下誤命中率過高，不列入。
+    "吳友如": ["吴友如", "友如", "嘉猷"],
+    "金蟾香": ["金桂", "蟾香", "塘香", "金塘香"],
+    "張志瀛": ["志瀛", "張志溔", "張志流"],
+    "周慕橋": ["周權", "慕橋", "暮橋", "夢蕉"],
+    "田子琳": ["子琳"],
+    "何元俊": ["何明甫", "明甫", "元俊", "何元後"],
+    "符節": ["符艮心", "艮心"],
+    "顧月洲": ["月洲"],
+    "馬子明": ["子明"],
+    "賈醒卿": ["醒卿"],
+    "李煥堯": ["李煥垚", "李焕尧", "煥堯"],
+    "吳子美": ["子美"],
+    "沈梅坡": ["沈梅波", "梅坡"],
+    "王釗": ["王劍"],
+    "管劬安": ["劬安"],
+    "金耐青": ["耐青"],
+    "戴子謙": ["子謙"],
+    "葛龍芝": ["龍芝"],
+    "金庸伯": ["庸伯"],
+    "朱儒賢": ["儒賢"],
+}
+
+# 展平為匹配用清單；命中任一形式後由 ARTIST_CANONICAL 歸一到代表名。
+ARTIST_WHITELIST = [name for canon, aliases in ARTIST_ALIASES.items() for name in [canon] + aliases]
+ARTIST_CANONICAL = {name: canon for canon, aliases in ARTIST_ALIASES.items() for name in [canon] + aliases}
 
 WORD_RE = re.compile(r'<span class="ocrx_word" title="bbox (\d+) (\d+) (\d+) (\d+)">([^<]+)</span>')
 LINE_RE = re.compile(r'<span class="ocr_line"[^>]*>(.*?)</span>\s*(?=<span class="ocr_line"|</p>)', re.S)
@@ -103,7 +129,12 @@ def metric_artist_match(files):
                 continue
             for name in ARTIST_WHITELIST:
                 if name in joined or (len(joined) == len(name) and edit_distance_le1(joined, name)):
-                    hits.append({"block_text": joined, "matched": name})
+                    # matched 為實際命中的署款形式，artist 為歸一後的代表名
+                    hits.append({
+                        "block_text": joined,
+                        "matched": name,
+                        "artist": ARTIST_CANONICAL[name],
+                    })
                     break
         results.append({"file": str(f), "hits": hits})
     n = len(results)

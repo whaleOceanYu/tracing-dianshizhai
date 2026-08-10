@@ -2,9 +2,10 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 
 const ITEMS = [
-  { href: "/", label: "首頁" },
-  { href: "/research", label: "研究資料庫" },
+  { href: "/", label: "搜索首頁" },
   { href: "/help", label: "使用說明" },
+  { href: "/shenbao", label: "《申報》對讀" },
+  { href: "/research", label: "研究資料庫" },
 ];
 
 export default function Nav() {

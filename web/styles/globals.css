@@ -94,11 +94,21 @@ a:hover { text-decoration: underline; }
   margin-bottom: 32px;
 }
 .project-name {
-  font-size: 12px;
-  letter-spacing: 0.14em;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin: 0 0 18px;
+  line-height: 1.25;
+}
+.project-name-en {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--ink-faint);
-  margin-bottom: 10px;
+  margin-top: 6px;
 }
 .wordmark-img {
   height: 120px;
