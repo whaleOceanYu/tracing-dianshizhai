@@ -1,0 +1,5842 @@
+{
+  "sample_size": 431,
+  "metric_1_ji_extraction": {
+    "n_pages": 431,
+    "ok": 275,
+    "multiple": 18,
+    "none": 138,
+    "success_rate": 0.6381,
+    "detail": [
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0428.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              17,
+              1277,
+              41,
+              1322
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0670.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0398.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              16,
+              788,
+              36,
+              813
+            ],
+            "y_ratio": 0.857
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0865.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0048.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              37,
+              789,
+              54,
+              817
+            ],
+            "y_ratio": 0.863
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0093.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              19,
+              1323,
+              45,
+              1362
+            ],
+            "y_ratio": 0.872
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0154.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "乙",
+            "bbox": [
+              1,
+              807,
+              13,
+              823
+            ],
+            "y_ratio": 0.889
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0110.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              9,
+              798,
+              26,
+              818
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0886.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "壬",
+            "bbox": [
+              21,
+              827,
+              34,
+              846
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0355.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              30,
+              804,
+              48,
+              830
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0350.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              12,
+              801,
+              31,
+              825
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0106.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0563.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              55,
+              1264,
+              80,
+              1285
+            ],
+            "y_ratio": 0.863
+          },
+          {
+            "char": "數",
+            "bbox": [
+              19,
+              1262,
+              48,
+              1307
+            ],
+            "y_ratio": 0.861
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0179.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              60,
+              1323,
+              84,
+              1344
+            ],
+            "y_ratio": 0.873
+          },
+          {
+            "char": "樂",
+            "bbox": [
+              22,
+              1328,
+              48,
+              1368
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0346.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              13,
+              805,
+              30,
+              827
+            ],
+            "y_ratio": 0.87
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0005.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0219.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0352.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              31,
+              1317,
+              59,
+              1354
+            ],
+            "y_ratio": 0.883
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0328.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              12,
+              807,
+              27,
+              827
+            ],
+            "y_ratio": 0.899
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0070.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              60,
+              1331,
+              84,
+              1352
+            ],
+            "y_ratio": 0.869
+          },
+          {
+            "char": "禮",
+            "bbox": [
+              22,
+              1339,
+              48,
+              1380
+            ],
+            "y_ratio": 0.874
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0460.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              27,
+              1313,
+              53,
+              1365
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0774.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "木",
+            "bbox": [
+              14,
+              803,
+              29,
+              824
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0017.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              20,
+              812,
+              39,
+              825
+            ],
+            "y_ratio": 0.9
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0950.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "癸",
+            "bbox": [
+              21,
+              803,
+              37,
+              822
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0542.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "己",
+            "bbox": [
+              20,
+              802,
+              36,
+              820
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0563.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0078.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              31,
+              1332,
+              57,
+              1372
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0709.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0494.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              16,
+              809,
+              32,
+              833
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0699.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0165.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              12,
+              804,
+              26,
+              823
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0357.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              19,
+              813,
+              37,
+              837
+            ],
+            "y_ratio": 0.889
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0247.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "絲",
+            "bbox": [
+              13,
+              799,
+              33,
+              827
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0448.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              11,
+              799,
+              27,
+              824
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0816.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              21,
+              813,
+              39,
+              838
+            ],
+            "y_ratio": 0.883
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0694.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              16,
+              808,
+              33,
+              835
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0347.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0354.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              32,
+              1310,
+              60,
+              1348
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0472.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戊",
+            "bbox": [
+              12,
+              824,
+              25,
+              845
+            ],
+            "y_ratio": 0.885
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0555.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              16,
+              1259,
+              45,
+              1296
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0800.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0351.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              13,
+              801,
+              31,
+              824
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0338.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              22,
+              800,
+              38,
+              820
+            ],
+            "y_ratio": 0.891
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0394.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              18,
+              797,
+              36,
+              817
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0233.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              42,
+              1305,
+              65,
+              1336
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0321.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              18,
+              791,
+              36,
+              815
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0755.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "木",
+            "bbox": [
+              12,
+              799,
+              24,
+              819
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0164.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/1007.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "癸",
+            "bbox": [
+              14,
+              811,
+              30,
+              828
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0411.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              11,
+              783,
+              27,
+              798
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0386.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              13,
+              828,
+              27,
+              844
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0090.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              15,
+              1320,
+              43,
+              1362
+            ],
+            "y_ratio": 0.87
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0487.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戊",
+            "bbox": [
+              11,
+              819,
+              27,
+              839
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0348.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              24,
+              828,
+              39,
+              843
+            ],
+            "y_ratio": 0.895
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0830.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0025.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              21,
+              1334,
+              50,
+              1372
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0436.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0808.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "木",
+            "bbox": [
+              21,
+              799,
+              37,
+              821
+            ],
+            "y_ratio": 0.872
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0227.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0471.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0309.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0030.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              41,
+              753,
+              55,
+              769
+            ],
+            "y_ratio": 0.83
+          },
+          {
+            "char": "申",
+            "bbox": [
+              21,
+              815,
+              34,
+              832
+            ],
+            "y_ratio": 0.899
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0003.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              21,
+              1220,
+              46,
+              1260
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0542.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              21,
+              1240,
+              48,
+              1280
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0721.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0376.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              21,
+              805,
+              39,
+              830
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0518.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              14,
+              1241,
+              41,
+              1281
+            ],
+            "y_ratio": 0.861
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0201.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0653.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              14,
+              816,
+              30,
+              837
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0122.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              12,
+              799,
+              28,
+              819
+            ],
+            "y_ratio": 0.887
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0584.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0704.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              19,
+              816,
+              34,
+              837
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0645.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0611.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              18,
+              792,
+              34,
+              809
+            ],
+            "y_ratio": 0.86
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0553.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              26,
+              799,
+              44,
+              822
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0699.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0383.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              19,
+              826,
+              34,
+              843
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0812.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              16,
+              814,
+              33,
+              841
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0525.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0061.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              42,
+              1338,
+              71,
+              1380
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0001.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0822.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0299.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丙",
+            "bbox": [
+              13,
+              818,
+              28,
+              836
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0239.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "絲",
+            "bbox": [
+              24,
+              793,
+              40,
+              812
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0134.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0618.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0907.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0071.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              18,
+              809,
+              38,
+              831
+            ],
+            "y_ratio": 0.89
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0258.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "絲",
+            "bbox": [
+              29,
+              800,
+              44,
+              820
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0532.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0361.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0122.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              19,
+              779,
+              34,
+              803
+            ],
+            "y_ratio": 0.863
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0790.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              19,
+              814,
+              35,
+              839
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0341.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              20,
+              804,
+              35,
+              827
+            ],
+            "y_ratio": 0.895
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0743.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0329.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0688.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              22,
+              814,
+              39,
+              836
+            ],
+            "y_ratio": 0.872
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0203.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0046.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              22,
+              793,
+              38,
+              821
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0827.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              16,
+              807,
+              32,
+              828
+            ],
+            "y_ratio": 0.885
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0378.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              14,
+              827,
+              29,
+              849
+            ],
+            "y_ratio": 0.896
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0047.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              21,
+              793,
+              37,
+              821
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0714.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              20,
+              810,
+              36,
+              830
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0543.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              18,
+              796,
+              35,
+              817
+            ],
+            "y_ratio": 0.863
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0221.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0104.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              12,
+              804,
+              24,
+              822
+            ],
+            "y_ratio": 0.892
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0615.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "己",
+            "bbox": [
+              12,
+              794,
+              27,
+              812
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0552.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              46,
+              789,
+              63,
+              802
+            ],
+            "y_ratio": 0.856
+          },
+          {
+            "char": "土",
+            "bbox": [
+              23,
+              798,
+              41,
+              819
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0341.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              18,
+              789,
+              35,
+              814
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0209.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "絲",
+            "bbox": [
+              10,
+              783,
+              25,
+              805
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0010.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "卯",
+            "bbox": [
+              23,
+              800,
+              35,
+              819
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0613.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0314.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              25,
+              795,
+              44,
+              818
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0246.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              16,
+              1338,
+              41,
+              1375
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0054.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              19,
+              821,
+              33,
+              837
+            ],
+            "y_ratio": 0.902
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0311.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              8,
+              841,
+              21,
+              861
+            ],
+            "y_ratio": 0.902
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0403.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              21,
+              1223,
+              45,
+              1270
+            ],
+            "y_ratio": 0.858
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0659.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0224.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              42,
+              1316,
+              66,
+              1350
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0669.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              21,
+              809,
+              37,
+              828
+            ],
+            "y_ratio": 0.874
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0894.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "壬",
+            "bbox": [
+              22,
+              825,
+              35,
+              846
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0700.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              20,
+              822,
+              35,
+              842
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0057.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              25,
+              819,
+              38,
+              837
+            ],
+            "y_ratio": 0.9
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0375.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              20,
+              828,
+              36,
+              852
+            ],
+            "y_ratio": 0.894
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0364.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              14,
+              834,
+              29,
+              850
+            ],
+            "y_ratio": 0.892
+          },
+          {
+            "char": "子",
+            "bbox": [
+              38,
+              833,
+              50,
+              845
+            ],
+            "y_ratio": 0.891
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0524.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              12,
+              802,
+              26,
+              821
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0301.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              10,
+              840,
+              27,
+              859
+            ],
+            "y_ratio": 0.898
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0284.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              20,
+              834,
+              32,
+              854
+            ],
+            "y_ratio": 0.895
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0334.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0745.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "木",
+            "bbox": [
+              18,
+              806,
+              35,
+              832
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0453.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              55,
+              1286,
+              76,
+              1325
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0279.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              39,
+              1354,
+              62,
+              1392
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0948.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0343.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              42,
+              803,
+              59,
+              826
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0932.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0158.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              21,
+              1346,
+              47,
+              1380
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0022.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              19,
+              779,
+              34,
+              803
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0413.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0120.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              42,
+              1290,
+              68,
+              1328
+            ],
+            "y_ratio": 0.869
+          },
+          {
+            "char": "元",
+            "bbox": [
+              80,
+              1286,
+              103,
+              1304
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0091.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              12,
+              814,
+              30,
+              838
+            ],
+            "y_ratio": 0.887
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0614.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0551.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0060.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              26,
+              1333,
+              53,
+              1379
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0074.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              14,
+              795,
+              31,
+              822
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0196.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              13,
+              1298,
+              42,
+              1335
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0417.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              29,
+              1275,
+              55,
+              1325
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0611.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0594.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              35,
+              1273,
+              62,
+              1306
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0447.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              14,
+              796,
+              28,
+              816
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0155.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              17,
+              784,
+              33,
+              803
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0049.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "卯",
+            "bbox": [
+              20,
+              806,
+              34,
+              827
+            ],
+            "y_ratio": 0.893
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0189.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              45,
+              821,
+              59,
+              840
+            ],
+            "y_ratio": 0.893
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0361.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              21,
+              821,
+              34,
+              844
+            ],
+            "y_ratio": 0.892
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0065.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              15,
+              806,
+              34,
+              828
+            ],
+            "y_ratio": 0.889
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0617.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0653.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "革",
+            "bbox": [
+              14,
+              806,
+              31,
+              834
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0479.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              31,
+              809,
+              43,
+              835
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0215.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              43,
+              1299,
+              68,
+              1333
+            ],
+            "y_ratio": 0.87
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0572.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0820.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0545.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "酉",
+            "bbox": [
+              14,
+              795,
+              32,
+              811
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0329.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              27,
+              1304,
+              50,
+              1342
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0437.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              23,
+              1285,
+              44,
+              1325
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0314.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0802.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              20,
+              810,
+              36,
+              834
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0959.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0701.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0281.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丙",
+            "bbox": [
+              17,
+              818,
+              33,
+              849
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0342.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              29,
+              789,
+              47,
+              813
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0412.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              18,
+              842,
+              35,
+              866
+            ],
+            "y_ratio": 0.902
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0490.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0171.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              17,
+              1329,
+              44,
+              1367
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0987.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0101.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0851.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0363.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              19,
+              1314,
+              47,
+              1355
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0513.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0539.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0589.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              23,
+              805,
+              39,
+              826
+            ],
+            "y_ratio": 0.86
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0502.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戊",
+            "bbox": [
+              11,
+              796,
+              25,
+              818
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0963.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "癸",
+            "bbox": [
+              29,
+              815,
+              46,
+              835
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0327.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              45,
+              1273,
+              72,
+              1312
+            ],
+            "y_ratio": 0.883
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0584.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0156.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              25,
+              805,
+              42,
+              827
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0252.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              28,
+              821,
+              43,
+              846
+            ],
+            "y_ratio": 0.898
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0243.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              15,
+              805,
+              31,
+              828
+            ],
+            "y_ratio": 0.896
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0500.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0815.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              37,
+              794,
+              53,
+              806
+            ],
+            "y_ratio": 0.869
+          },
+          {
+            "char": "木",
+            "bbox": [
+              14,
+              799,
+              30,
+              822
+            ],
+            "y_ratio": 0.874
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0429.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              25,
+              1282,
+              47,
+              1321
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0084.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              25,
+              791,
+              41,
+              814
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0238.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "絲",
+            "bbox": [
+              26,
+              798,
+              42,
+              817
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0024.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              14,
+              781,
+              32,
+              807
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0718.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0573.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0153.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0721.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              13,
+              805,
+              30,
+              831
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0791.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0085.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              15,
+              820,
+              27,
+              836
+            ],
+            "y_ratio": 0.898
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0212.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "絲",
+            "bbox": [
+              0,
+              784,
+              23,
+              801
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0768.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              19,
+              804,
+              34,
+              829
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0526.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              28,
+              1228,
+              55,
+              1267
+            ],
+            "y_ratio": 0.852
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0794.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0112.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              36,
+              1289,
+              63,
+              1323
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0181.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0551.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              24,
+              1263,
+              49,
+              1294
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0568.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              24,
+              802,
+              40,
+              821
+            ],
+            "y_ratio": 0.857
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0777.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              19,
+              817,
+              36,
+              842
+            ],
+            "y_ratio": 0.887
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0458.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0214.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0449.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              43,
+              1282,
+              63,
+              1320
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0104.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              27,
+              1287,
+              54,
+              1326
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0808.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0018.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              47,
+              1327,
+              74,
+              1365
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0352.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0293.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              38,
+              1287,
+              67,
+              1317
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0318.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0054.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "卯",
+            "bbox": [
+              13,
+              810,
+              29,
+              831
+            ],
+            "y_ratio": 0.896
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0160.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0541.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              31,
+              1242,
+              59,
+              1280
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0899.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "壬",
+            "bbox": [
+              21,
+              828,
+              35,
+              848
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0030.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              52,
+              1337,
+              79,
+              1375
+            ],
+            "y_ratio": 0.883
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0459.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              16,
+              796,
+              31,
+              818
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0955.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "癸",
+            "bbox": [
+              13,
+              815,
+              28,
+              834
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0416.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              25,
+              1275,
+              50,
+              1321
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0564.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0168.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              30,
+              1322,
+              56,
+              1367
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0324.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              35,
+              1279,
+              62,
+              1312
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0131.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              40,
+              1310,
+              65,
+              1345
+            ],
+            "y_ratio": 0.872
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0268.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              33,
+              1357,
+              58,
+              1392
+            ],
+            "y_ratio": 0.878
+          },
+          {
+            "char": "金",
+            "bbox": [
+              74,
+              1346,
+              90,
+              1368
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0047.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              36,
+              1332,
+              62,
+              1370
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0499.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0782.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0332.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0029.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              15,
+              780,
+              31,
+              804
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0720.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "木",
+            "bbox": [
+              17,
+              1529,
+              45,
+              1575
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0629.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              20,
+              800,
+              34,
+              819
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0456.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              17,
+              821,
+              32,
+              842
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0584.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              24,
+              1266,
+              49,
+              1298
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0075.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              18,
+              817,
+              37,
+              837
+            ],
+            "y_ratio": 0.89
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0420.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              23,
+              833,
+              40,
+              856
+            ],
+            "y_ratio": 0.897
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0178.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              10,
+              802,
+              27,
+              826
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0546.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              18,
+              797,
+              35,
+              817
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0682.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              24,
+              807,
+              42,
+              836
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0253.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0051.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              32,
+              1321,
+              61,
+              1362
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0173.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0769.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              24,
+              800,
+              39,
+              824
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0099.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              19,
+              819,
+              38,
+              839
+            ],
+            "y_ratio": 0.892
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0606.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0214.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0209.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0202.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0222.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0045.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              24,
+              793,
+              40,
+              820
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0576.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0316.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              37,
+              1542,
+              73,
+              1576
+            ],
+            "y_ratio": 0.894
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0081.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              26,
+              814,
+              45,
+              836
+            ],
+            "y_ratio": 0.896
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0336.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0642.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0428.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0099.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              15,
+              807,
+              29,
+              826
+            ],
+            "y_ratio": 0.896
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0252.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0383.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              22,
+              839,
+              39,
+              862
+            ],
+            "y_ratio": 0.901
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0003.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              33,
+              1543,
+              62,
+              1569
+            ],
+            "y_ratio": 0.901
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0770.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辛",
+            "bbox": [
+              21,
+              822,
+              36,
+              844
+            ],
+            "y_ratio": 0.885
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0616.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0240.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              26,
+              1309,
+              53,
+              1347
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0476.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              40,
+              1296,
+              61,
+              1338
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0359.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "行",
+            "bbox": [
+              16,
+              800,
+              32,
+              822
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0304.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              19,
+              833,
+              31,
+              855
+            ],
+            "y_ratio": 0.895
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0541.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0324.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              18,
+              789,
+              36,
+              812
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0860.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0320.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              20,
+              798,
+              40,
+              818
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0498.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0015.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              20,
+              810,
+              34,
+              821
+            ],
+            "y_ratio": 0.898
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0143.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              44,
+              1305,
+              71,
+              1348
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0755.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辛",
+            "bbox": [
+              28,
+              814,
+              43,
+              837
+            ],
+            "y_ratio": 0.887
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0025.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              23,
+              779,
+              38,
+              805
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0251.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              73,
+              1325,
+              89,
+              1345
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0595.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              26,
+              1259,
+              52,
+              1293
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0399.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0102.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              32,
+              1305,
+              61,
+              1335
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0278.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              31,
+              1349,
+              57,
+              1385
+            ],
+            "y_ratio": 0.874
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0557.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0035.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              23,
+              817,
+              39,
+              828
+            ],
+            "y_ratio": 0.901
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0457.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0118.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              16,
+              800,
+              32,
+              820
+            ],
+            "y_ratio": 0.887
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0357.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              18,
+              804,
+              35,
+              826
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0158.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              22,
+              796,
+              38,
+              816
+            ],
+            "y_ratio": 0.869
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0639.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0692.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0344.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              16,
+              823,
+              34,
+              836
+            ],
+            "y_ratio": 0.89
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0401.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0408.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              16,
+              1233,
+              38,
+              1276
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0724.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0543.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0251.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丙",
+            "bbox": [
+              17,
+              810,
+              33,
+              839
+            ],
+            "y_ratio": 0.885
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0495.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0308.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              37,
+              1465,
+              72,
+              1506
+            ],
+            "y_ratio": 0.87
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0337.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0673.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              17,
+              810,
+              29,
+              830
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0036.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              42,
+              1354,
+              67,
+              1390
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0472.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              26,
+              1305,
+              50,
+              1347
+            ],
+            "y_ratio": 0.87
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0729.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              18,
+              802,
+              36,
+              827
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0590.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              21,
+              807,
+              38,
+              825
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0013.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              16,
+              775,
+              33,
+              800
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0609.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              18,
+              794,
+              35,
+              815
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0168.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0391.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              21,
+              794,
+              38,
+              815
+            ],
+            "y_ratio": 0.863
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0484.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              38,
+              1275,
+              63,
+              1297
+            ],
+            "y_ratio": 0.871
+          },
+          {
+            "char": "書",
+            "bbox": [
+              8,
+              1295,
+              25,
+              1321
+            ],
+            "y_ratio": 0.885
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0105.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              16,
+              805,
+              35,
+              822
+            ],
+            "y_ratio": 0.893
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0570.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              84,
+              1267,
+              111,
+              1290
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0306.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              34,
+              1274,
+              59,
+              1309
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0693.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              14,
+              818,
+              31,
+              840
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0138.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              23,
+              782,
+              40,
+              804
+            ],
+            "y_ratio": 0.863
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0719.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              16,
+              805,
+              33,
+              834
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0317.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              13,
+              795,
+              36,
+              813
+            ],
+            "y_ratio": 0.876
+          },
+          {
+            "char": "竹",
+            "bbox": [
+              13,
+              798,
+              32,
+              813
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0249.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              31,
+              1343,
+              56,
+              1379
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0088.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              11,
+              1325,
+              38,
+              1365
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0515.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/1029.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0345.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              18,
+              821,
+              38,
+              836
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0182.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0736.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戌",
+            "bbox": [
+              21,
+              795,
+              38,
+              817
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0358.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              30,
+              813,
+              46,
+              837
+            ],
+            "y_ratio": 0.889
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0527.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              27,
+              1251,
+              53,
+              1291
+            ],
+            "y_ratio": 0.867
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0062.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              15,
+              812,
+              38,
+              827
+            ],
+            "y_ratio": 0.894
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0315.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0401.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "未",
+            "bbox": [
+              15,
+              838,
+              30,
+              859
+            ],
+            "y_ratio": 0.898
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0434.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              25,
+              1270,
+              45,
+              1317
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0459.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0597.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              22,
+              1257,
+              48,
+              1290
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0198.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "巳",
+            "bbox": [
+              19,
+              815,
+              38,
+              832
+            ],
+            "y_ratio": 0.899
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0167.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              30,
+              1334,
+              55,
+              1369
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0141.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              9,
+              795,
+              26,
+              820
+            ],
+            "y_ratio": 0.86
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0122.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              34,
+              1281,
+              61,
+              1317
+            ],
+            "y_ratio": 0.863
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0574.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0378.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              19,
+              804,
+              35,
+              829
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0818.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0136.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              26,
+              1319,
+              53,
+              1356
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0717.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0362.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              22,
+              833,
+              36,
+              848
+            ],
+            "y_ratio": 0.891
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0041.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              85,
+              1324,
+              111,
+              1346
+            ],
+            "y_ratio": 0.869
+          },
+          {
+            "char": "禮",
+            "bbox": [
+              47,
+              1335,
+              72,
+              1374
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0173.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0099.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/1016.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0559.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "酉",
+            "bbox": [
+              23,
+              797,
+              39,
+              821
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0613.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0773.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              54,
+              835,
+              68,
+              847
+            ],
+            "y_ratio": 0.898
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0597.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0010.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              73,
+              1267,
+              94,
+              1291
+            ],
+            "y_ratio": 0.862
+          },
+          {
+            "char": "禮",
+            "bbox": [
+              36,
+              1281,
+              62,
+              1312
+            ],
+            "y_ratio": 0.872
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0120.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              19,
+              784,
+              36,
+              805
+            ],
+            "y_ratio": 0.868
+          },
+          {
+            "char": "金",
+            "bbox": [
+              46,
+              800,
+              58,
+              809
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0389.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              21,
+              1268,
+              47,
+              1305
+            ],
+            "y_ratio": 0.879
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0336.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              30,
+              1313,
+              57,
+              1351
+            ],
+            "y_ratio": 0.888
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0527.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "己",
+            "bbox": [
+              11,
+              789,
+              25,
+              807
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0507.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              16,
+              1251,
+              42,
+              1294
+            ],
+            "y_ratio": 0.87
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0264.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              43,
+              1373,
+              71,
+              1418
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0279.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "午",
+            "bbox": [
+              19,
+              832,
+              32,
+              853
+            ],
+            "y_ratio": 0.893
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0055.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "卯",
+            "bbox": [
+              21,
+              809,
+              36,
+              828
+            ],
+            "y_ratio": 0.895
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0072.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              35,
+              1340,
+              60,
+              1382
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0226.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0353.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              19,
+              817,
+              36,
+              836
+            ],
+            "y_ratio": 0.883
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0186.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              23,
+              1320,
+              47,
+              1355
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0947.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0557.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "土",
+            "bbox": [
+              21,
+              792,
+              39,
+              813
+            ],
+            "y_ratio": 0.859
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0590.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0771.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0809.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "木",
+            "bbox": [
+              29,
+              791,
+              44,
+              814
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0287.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "子",
+            "bbox": [
+              45,
+              816,
+              54,
+              826
+            ],
+            "y_ratio": 0.876
+          },
+          {
+            "char": "午",
+            "bbox": [
+              15,
+              831,
+              29,
+              853
+            ],
+            "y_ratio": 0.892
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0439.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0388.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "丁",
+            "bbox": [
+              12,
+              832,
+              26,
+              849
+            ],
+            "y_ratio": 0.893
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0618.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0606.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0384.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              13,
+              809,
+              31,
+              835
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0139.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "石",
+            "bbox": [
+              23,
+              785,
+              40,
+              809
+            ],
+            "y_ratio": 0.866
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0274.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "元",
+            "bbox": [
+              64,
+              1349,
+              92,
+              1368
+            ],
+            "y_ratio": 0.873
+          },
+          {
+            "char": "射",
+            "bbox": [
+              24,
+              1357,
+              51,
+              1392
+            ],
+            "y_ratio": 0.878
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0224.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0171.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0692.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0508.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              22,
+              807,
+              36,
+              829
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0576.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0518.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0635.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0521.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              18,
+              1239,
+              47,
+              1276
+            ],
+            "y_ratio": 0.86
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0557.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              21,
+              1255,
+              50,
+              1289
+            ],
+            "y_ratio": 0.857
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0468.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              21,
+              815,
+              34,
+              835
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0018.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "卯",
+            "bbox": [
+              11,
+              805,
+              31,
+              820
+            ],
+            "y_ratio": 0.893
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0733.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辛",
+            "bbox": [
+              15,
+              803,
+              31,
+              829
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0421.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "書",
+            "bbox": [
+              16,
+              1263,
+              40,
+              1302
+            ],
+            "y_ratio": 0.862
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0490.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "申",
+            "bbox": [
+              20,
+              804,
+              32,
+              825
+            ],
+            "y_ratio": 0.874
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0536.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              33,
+              1244,
+              64,
+              1285
+            ],
+            "y_ratio": 0.868
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0173.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              16,
+              1317,
+              41,
+              1356
+            ],
+            "y_ratio": 0.864
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0757.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0383.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              33,
+              1271,
+              59,
+              1308
+            ],
+            "y_ratio": 0.881
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0018.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "甲",
+            "bbox": [
+              14,
+              805,
+              26,
+              819
+            ],
+            "y_ratio": 0.892
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0215.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0636.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0077.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "金",
+            "bbox": [
+              15,
+              800,
+              31,
+              826
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0025.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0820.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              25,
+              805,
+              43,
+              832
+            ],
+            "y_ratio": 0.875
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0546.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              37,
+              1229,
+              63,
+              1264
+            ],
+            "y_ratio": 0.856
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0183.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              22,
+              1328,
+              49,
+              1367
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0044.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              14,
+              1338,
+              38,
+              1387
+            ],
+            "y_ratio": 0.878
+          },
+          {
+            "char": "元",
+            "bbox": [
+              50,
+              1331,
+              77,
+              1352
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0242.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "射",
+            "bbox": [
+              41,
+              1319,
+              63,
+              1355
+            ],
+            "y_ratio": 0.876
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0954.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "癸",
+            "bbox": [
+              17,
+              807,
+              35,
+              824
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0481.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0144.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "乙",
+            "bbox": [
+              26,
+              812,
+              44,
+              830
+            ],
+            "y_ratio": 0.894
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0672.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0322.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "竹",
+            "bbox": [
+              18,
+              793,
+              36,
+              817
+            ],
+            "y_ratio": 0.873
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0066.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              14,
+              802,
+              33,
+              826
+            ],
+            "y_ratio": 0.884
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0024.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0497.hocr",
+        "status": "multiple",
+        "candidates": [
+          {
+            "char": "子",
+            "bbox": [
+              30,
+              815,
+              46,
+              835
+            ],
+            "y_ratio": 0.882
+          },
+          {
+            "char": "戌",
+            "bbox": [
+              5,
+              819,
+              20,
+              844
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0156.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "乙",
+            "bbox": [
+              24,
+              810,
+              40,
+              827
+            ],
+            "y_ratio": 0.892
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0162.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0832.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "亥",
+            "bbox": [
+              26,
+              801,
+              44,
+              826
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0638.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0479.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "戊",
+            "bbox": [
+              11,
+              819,
+              27,
+              840
+            ],
+            "y_ratio": 0.88
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0421.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "匏",
+            "bbox": [
+              13,
+              787,
+              32,
+              811
+            ],
+            "y_ratio": 0.865
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0589.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "數",
+            "bbox": [
+              12,
+              1256,
+              38,
+              1290
+            ],
+            "y_ratio": 0.857
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0107.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "樂",
+            "bbox": [
+              41,
+              1293,
+              65,
+              1328
+            ],
+            "y_ratio": 0.871
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0528.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0304.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              37,
+              1277,
+              64,
+              1311
+            ],
+            "y_ratio": 0.886
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0675.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "庚",
+            "bbox": [
+              20,
+              816,
+              35,
+              835
+            ],
+            "y_ratio": 0.877
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0051.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "卯",
+            "bbox": [
+              9,
+              804,
+              23,
+              823
+            ],
+            "y_ratio": 0.89
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0100.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "辰",
+            "bbox": [
+              19,
+              822,
+              36,
+              842
+            ],
+            "y_ratio": 0.895
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0202.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0319.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "御",
+            "bbox": [
+              42,
+              1281,
+              66,
+              1315
+            ],
+            "y_ratio": 0.889
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0111.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0544.hocr",
+        "status": "none",
+        "candidates": []
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0019.hocr",
+        "status": "ok",
+        "candidates": [
+          {
+            "char": "禮",
+            "bbox": [
+              36,
+              1337,
+              63,
+              1374
+            ],
+            "y_ratio": 0.882
+          }
+        ]
+      }
+    ],
+    "refined_breakdown": {
+      "n_pages": 431,
+      "exact_match": 275,
+      "exact_match_rate": 0.6381,
+      "position_found_but_misread_or_multi": 124,
+      "truly_no_marker_detected": 32,
+      "truly_no_marker_rate": 0.0742,
+      "position_located_rate": 0.9258
+    }
+  },
+  "metric_2_artist_match": {
+    "n_pages": 431,
+    "matched_pages": 15,
+    "match_rate": 0.0348,
+    "detail": [
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0154.hocr",
+        "hits": [
+          {
+            "block_text": "吴友如",
+            "matched": "吳友如"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0555.hocr",
+        "hits": [
+          {
+            "block_text": "張志流",
+            "matched": "張志瀛"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0233.hocr",
+        "hits": [
+          {
+            "block_text": "何元债",
+            "matched": "何元俊"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0552.hocr",
+        "hits": [
+          {
+            "block_text": "何元債",
+            "matched": "何元俊"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0613.hocr",
+        "hits": [
+          {
+            "block_text": "吳友關",
+            "matched": "吳友如"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0057.hocr",
+        "hits": [
+          {
+            "block_text": "馬子明",
+            "matched": "馬子明"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0279.hocr",
+        "hits": [
+          {
+            "block_text": "張志流",
+            "matched": "張志瀛"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0215.hocr",
+        "hits": [
+          {
+            "block_text": "張志流",
+            "matched": "張志瀛"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0251.hocr",
+        "hits": [
+          {
+            "block_text": "金燒香",
+            "matched": "金蟾香"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0484.hocr",
+        "hits": [
+          {
+            "block_text": "何元後",
+            "matched": "何元俊"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0249.hocr",
+        "hits": [
+          {
+            "block_text": "張志流",
+            "matched": "張志瀛"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0527.hocr",
+        "hits": [
+          {
+            "block_text": "張志流",
+            "matched": "張志瀛"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0421.hocr",
+        "hits": [
+          {
+            "block_text": "何元後",
+            "matched": "何元俊"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0383.hocr",
+        "hits": [
+          {
+            "block_text": "張志流",
+            "matched": "張志瀛"
+          }
+        ]
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0954.hocr",
+        "hits": [
+          {
+            "block_text": "馬手明",
+            "matched": "馬子明"
+          }
+        ]
+      }
+    ]
+  },
+  "metric_3_stated_date_candidate": {
+    "n_pages": 431,
+    "candidate_pages": 19,
+    "candidate_rate": 0.0441,
+    "detail": [
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0048.hocr",
+        "candidate": true,
+        "matched_span": "六月初五六日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0078.hocr",
+        "candidate": true,
+        "matched_span": "二月某日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0338.hocr",
+        "candidate": true,
+        "matched_span": "九月日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0376.hocr",
+        "candidate": true,
+        "matched_span": "六月初九日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0057.hocr",
+        "candidate": true,
+        "matched_span": "四月十八日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0215.hocr",
+        "candidate": true,
+        "matched_span": "七月朔日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0281.hocr",
+        "candidate": true,
+        "matched_span": "正月十五日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0808.hocr",
+        "candidate": true,
+        "matched_span": "八月日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0168.hocr",
+        "candidate": true,
+        "matched_span": "四月二十六日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0324.hocr",
+        "candidate": true,
+        "matched_span": "正月初五日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0029.hocr",
+        "candidate": true,
+        "matched_span": "五月二十二日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075644/0557.hocr",
+        "candidate": true,
+        "matched_span": "十一月二十二日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0337.hocr",
+        "candidate": true,
+        "matched_span": "五月十八日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0613.hocr",
+        "candidate": true,
+        "matched_span": "六月二十六日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0139.hocr",
+        "candidate": true,
+        "matched_span": "三月日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0421.hocr",
+        "candidate": true,
+        "matched_span": "十九九月十九等日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075645/0490.hocr",
+        "candidate": true,
+        "matched_span": "正月二十二日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075646/0636.hocr",
+        "candidate": true,
+        "matched_span": "三月二十八日"
+      },
+      {
+        "file": "/Users/whaleocean/Desktop/IDHFUS_workspace/data/raw/bsb00075647/0589.hocr",
+        "candidate": true,
+        "matched_span": "九月二十五日"
+      }
+    ]
+  },
+  "metric_4_char_mismatch": {
+    "method": "模型（本AI）對照 IIIF 原圖區域裁切逐字轉錄，與 BSB hOCR 原文做字符級 diff，統計不一致字數佔比。這是「不一致率」而非嚴格 CER——模型轉錄本身未經人工校準，可能包含轉錄者自己的誤讀。郁文靜需人工核對本頁（及另 1-2 頁）以校準此數字。",
+    "sample": [
+      {
+        "object": "bsb00075647",
+        "page": 5,
+        "region": "正文主文字塊（不含篇名列與版心集名字）",
+        "hocr_char_count": 207,
+        "diff_char_count": 33,
+        "mismatch_rate_char_level": 0.1594,
+        "diff_ops": 26,
+        "similarity_ratio_difflib": 0.8426,
+        "note_on_diff_composition": "26處差異中，至少6處是已知的簡繁混用/異體字（门/門、顾/顧等），屬產品設計已規劃由 OpenCC 歸一化層處理，不需模型校正；其餘約20處為字形層級的誤讀（如 馬/焉、頁/負、厄/死、孫/機），需靠 text_corrected 層的多模態模型比對原圖校正。",
+        "verified_by_human": false
+      }
+    ],
+    "n_pages_sampled": 1,
+    "caveat": "僅 1 頁全文比對，樣本量遠低於 20-30 頁基線要求，且比對基準（模型轉錄）本身未經人工核實。此數字只能用來判斷「量級」（個位數%還是雙位數%），不能作為最終字錯率引用。"
+  }
+}

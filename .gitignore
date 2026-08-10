@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# BSB hOCR 原始快取——可用 scripts/fetch_bsb.py 重新產生，不進 repo
+data/raw/
+
+# 前端建置產物與依賴
+web/node_modules/
+web/.next/
+web/.vercel/
