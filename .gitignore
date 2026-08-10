@@ -10,3 +10,7 @@ data/raw/
 web/node_modules/
 web/.next/
 web/.vercel/
+
+# 內部工作文檔：對話紀錄、報名表草稿、郵件草稿、賽事文件（含個人聯絡方式）
+# 一律不進公開倉庫，僅保留在本機。
+docs/
