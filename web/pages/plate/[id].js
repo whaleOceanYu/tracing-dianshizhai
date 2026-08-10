@@ -55,7 +55,7 @@ export default function PlateDetail({ plate }) {
   return (
     <div className="page">
       <Head>
-        <title>{plate.title} · 點石齋畫報</title>
+        <title>{plate.title} · 点石尋踪</title>
       </Head>
       <Script
         src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"

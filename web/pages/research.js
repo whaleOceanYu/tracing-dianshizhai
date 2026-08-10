@@ -4,7 +4,7 @@ export default function Research() {
   return (
     <div className="page">
       <Head>
-        <title>研究資料庫 · 點石齋畫報</title>
+        <title>研究資料庫 · 点石尋踪</title>
       </Head>
       <div className="eyebrow">研究資料庫</div>
       <h1 className="display" style={{ fontSize: 28, margin: "0 0 12px" }}>建置中</h1>

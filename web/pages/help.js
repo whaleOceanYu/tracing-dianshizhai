@@ -4,7 +4,7 @@ export default function Help() {
   return (
     <div className="page">
       <Head>
-        <title>使用說明 · 點石齋畫報</title>
+        <title>使用說明 · 点石尋踪</title>
       </Head>
       <div className="eyebrow">使用說明</div>
       <h1 className="display" style={{ fontSize: 28, margin: "0 0 20px" }}>網站功能與現況</h1>

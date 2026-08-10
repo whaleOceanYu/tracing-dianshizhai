@@ -124,10 +124,11 @@ export default function Home() {
   return (
     <div className="page">
       <Head>
-        <title>點石齋畫報 · 檢索平台</title>
+        <title>点石尋踪 · 《點石齋畫報》數位人文研究平台</title>
       </Head>
 
       <div className="masthead">
+        <div className="project-name">点石尋踪 Tracing Dianshizhai</div>
         <img src="/images/title-wordmark.png" alt="點石齋畫報" className="wordmark-img" />
         <div className="masthead-sub">BSB 藏本 IIIF 全文影像</div>
         <div className="corpus-stat">
