@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fhelp","\u002Fplate\u002F[id]","\u002Fshenbao"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
